@@ -1,0 +1,66 @@
+BEYOND THE FLOWERS — IMAGE LIBRARY
+===================================
+
+ضعي الصور داخل هذا المجلد بالأسماء التالية تماماً.
+
+الصور الرئيسية:
+carnation.jpg  = القرنفل / Carnation
+daisy.jpg  = الأقحوان / Daisy
+lavender.jpg  = اللافندر / Lavender
+lily.jpg  = الزنبق / Lily
+orchid.jpg  = الأوركيد / Orchid
+rose.jpg  = الورد الجوري / Rose
+sunflower.jpg  = دوار الشمس / Sunflower
+tulip.jpg  = التوليب / Tulip
+gardenia.jpg  = الغاردينيا / Gardenia
+peony.jpg  = الفاوانيا / Peony
+camellia.jpg  = الكاميليا / Camellia
+daffodil.jpg  = النرجس / Daffodil
+jasmine.jpg  = الياسمين / Jasmine
+hydrangea.jpg  = القرطاسية (الكوبية) / Hydrangea
+
+صورة الباقة الرئيسية:
+bouquet.png
+
+صور ألوان الزهور الاختيارية (تظهر عند فتح Flower Colors):
+carnation-الحب والإعجاب.jpg  = القرنفل / أحمر
+carnation-الامتنان والمودة.jpg  = القرنفل / وردي
+carnation-النقاء.jpg  = القرنفل / أبيض
+daisy-البراءة.jpg  = الأقحوان / أبيض
+daisy-البهجة.jpg  = الأقحوان / أصفر
+daisy-المودة.jpg  = الأقحوان / وردي
+lavender-الهدوء والرقي.jpg  = اللافندر / بنفسجي
+lavender-الصفاء.jpg  = اللافندر / أبيض
+lily-النقاء.jpg  = الزنبق / أبيض
+lily-الإعجاب.jpg  = الزنبق / وردي
+lily-الحيوية.jpg  = الزنبق / برتقالي
+orchid-الرقي.jpg  = الأوركيد / بنفسجي
+orchid-الرقة.jpg  = الأوركيد / وردي
+orchid-النقاء.jpg  = الأوركيد / أبيض
+rose-الحب والشغف.jpg  = الورد الجوري / أحمر
+rose-الإعجاب والامتنان.jpg  = الورد الجوري / وردي
+rose-النقاء.jpg  = الورد الجوري / أبيض
+rose-الصداقة والبهجة.jpg  = الورد الجوري / أصفر
+sunflower-الفرح والحيوية.jpg  = دوار الشمس / أصفر
+sunflower-الدفء والحماس.jpg  = دوار الشمس / برتقالي
+tulip-الحب.jpg  = التوليب / أحمر
+tulip-المودة.jpg  = التوليب / وردي
+tulip-البهجة.jpg  = التوليب / أصفر
+tulip-الصفاء.jpg  = التوليب / أبيض
+gardenia-النقاء والصفاء.jpg  = الغاردينيا / أبيض
+peony-الرومانسية.jpg  = الفاوانيا / وردي
+peony-الصفاء.jpg  = الفاوانيا / أبيض
+peony-الشغف.jpg  = الفاوانيا / أحمر
+camellia-الشغف.jpg  = الكاميليا / أحمر
+camellia-الإعجاب.jpg  = الكاميليا / وردي
+camellia-الصفاء.jpg  = الكاميليا / أبيض
+daffodil-البهجة والأمل.jpg  = النرجس / أصفر
+daffodil-النقاء.jpg  = النرجس / أبيض
+jasmine-النقاء.jpg  = الياسمين / أبيض
+jasmine-الدفء والبهجة.jpg  = الياسمين / أصفر
+hydrangea-الهدوء والامتنان.jpg  = القرطاسية (الكوبية) / أزرق
+hydrangea-المودة.jpg  = القرطاسية (الكوبية) / وردي
+hydrangea-الصفاء.jpg  = القرطاسية (الكوبية) / أبيض
+hydrangea-الرقي.jpg  = القرطاسية (الكوبية) / بنفسجي
+
+ملاحظة: إذا لم تجهزي صورة لون معين، اتركيها حالياً؛ النص سيبقى ظاهراً. احفظي صور الزهور بصيغة JPG والباقة بصيغة PNG.
